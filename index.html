@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Gourmandises Maison – Recettes faciles</title>
+
+  <meta name="description" content="Recettes gourmandes, simples et accessibles à toute la famille.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="canonical" href="https://ton-site.fr">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="top-header container-1000">
+  <div class="logo">🍽️ Gourmandises Maison</div>
+  <nav>
+    <a class="button2" href="index.html">Recettes</a> 
+    <a href="favorites.html">❤️ Favoris</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Des recettes <br> qui donnent faim 🤤</h1>
+    <p class="margin-top-50 margin-bottom-50">Simples, gourmandes accessibles à tous les âges</p>
+    <a class="button" href="">Voir les recettes</a>
+  </div>
+</section>
+
+<div class="ad">Publicité</div>
+
+<main>
+  <input type="search" id="search" placeholder="🔍 Rechercher une recette">
+
+  <section id="recipes" class="grid"></section>
+</main>
+
+<footer>
+  <p>© 2026 – Gourmandises Maison</p>
+  <p>
+    <a href="#">Mentions légales</a> •
+    <a href="#">Politique de confidentialité</a>
+  </p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}
+</script>
+
+</body>
+</html>
